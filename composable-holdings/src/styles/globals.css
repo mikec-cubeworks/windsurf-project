@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+@layer base {
+  :root {
+    --grid-size: 8px;
+  }
+  
+  html {
+    @apply bg-carbon text-primary-text;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  body {
+    @apply font-sans;
+    line-height: 1.5;
+    letter-spacing: 0.01em;
+  }
+  
+  /* Typography */
+  h1, h2, h3 {
+    @apply font-semibold leading-tight tracking-tight;
+    color: #E6E8EC;
+  }
+  
+  h4, h5, h6 {
+    @apply font-medium leading-tight tracking-tight;
+    color: #E6E8EC;
+  }
+  
+  h1 { 
+    @apply text-4xl md:text-5xl lg:text-6xl;
+    letter-spacing: -0.02em;
+  }
+  
+  h2 { 
+    @apply text-3xl md:text-4xl;
+    letter-spacing: -0.015em;
+  }
+  
+  h3 { 
+    @apply text-2xl md:text-3xl;
+  }
+  
+  h4 { 
+    @apply text-xl md:text-2xl;
+  }
+  
+  p, li {
+    @apply text-base md:text-lg text-secondary-text;
+    line-height: 1.625;
+  }
+  
+  .text-mono {
+    @apply font-mono text-sm text-secondary-text;
+    letter-spacing: 0.01em;
+  }
+  
+  /* Layout */
+  .container {
+    @apply px-4 mx-auto;
+    max-width: 1320px;
+    width: 100%;
+  }
+  
+  .section {
+    @apply py-12 md:py-24;
+  }
+  
+  .section-inner {
+    @apply max-w-4xl;
+  }
+  
+  /* Buttons */
+  .btn {
+    @apply inline-flex items-center justify-center px-6 py-3 border border-transparent text-sm font-medium rounded-sm transition-colors duration-200;
+    min-height: 48px;
+  }
+  
+  .btn-primary {
+    @apply bg-teal text-carbon hover:bg-opacity-90;
+  }
+  
+  .btn-outline {
+    @apply border border-slate text-primary-text hover:bg-graphite;
+  }
+  
+  /* Links */
+  a:not(.btn) {
+    @apply text-teal hover:text-opacity-80 transition-colors duration-200;
+  }
+  
+  /* Custom utilities */
+  .grid-12 {
+    @apply grid grid-cols-12 gap-x-4;
+  }
+  
+  .text-gradient {
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-image: linear-gradient(90deg, #E6E8EC 0%, #B5B8C2 100%);
+  }
+}
